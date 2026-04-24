@@ -1,0 +1,15 @@
+body{
+background: url(https://yt3.googleusercontent.com/ytc/AIdro_k32i6Ro5pozTVQcpcgq88hVz1Ie8oFDFHRYKY4ViY9zdo=s900-c-k-c0x00ffffff-no-rj);
+background-repeat: no-repeat ;
+background-size: cover;
+}
+
+.formul{
+    max-width: 700px;
+    margin: auto;
+    margin-top: 40px;
+    padding: 25px;
+    background-color: darkgoldenrod(225, 166, 0);
+    border-radius: 10px;
+    box-shadow: 0px, 0px, 12px rgb(0, 0, 0);
+}
